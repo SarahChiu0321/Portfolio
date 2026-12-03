@@ -29,10 +29,11 @@ const projectsData = [
     {
         title: "Analog Circuit Design: PCB and HSPICE",
         meta: "Electronic Circuits Lab I–II · 2024 – 2025",
-        description: "Designed and hand-fabricated a three-stage board: voltage quadrupler, LDO regulator (op-amp with power PMOS) and common-source amplifier. The LDO regulated the 18.1 V quadrupler output to 15.0 V; the amplifier gain was about 1.62.",
+        description: "Designed and hand-fabricated a three-stage board: voltage quadrupler, LDO regulator (op-amp with power PMOS) and common-source amplifier. The LDO regulated the 18.1 V quadrupler output to 15.0 V; the amplifier gain was about 1.62. In HSPICE, built up a two-stage op-amp with Miller compensation (phase margin from about 0° to 45°), a constant-gm bias source and a bandgap reference checked across temperature, supply and process corners.",
         tags: ["PCB Fabrication", "HSPICE", "Oscilloscope"],
         links: [
-            { label: "Project page", url: REPO + "/analog-circuit" },
+            { label: "PCB project", url: REPO + "/analog-circuit" },
+            { label: "HSPICE labs", url: REPO + "/analog-circuit/hspice-labs" },
             { label: "Report (PDF)", url: REPO + "/analog-circuit/pcb-project.pdf" }
         ]
     },
