@@ -67,7 +67,15 @@ section { padding: 100px 0; border-bottom: 1px solid var(--border); }
 .card-footer { display: flex; flex-wrap: wrap; gap: 0.5rem; border-top: 1px solid var(--border); padding-top: 1.2rem; }
 .mini-tag { font-size: 0.75rem; background: #eff6ff; color: var(--accent); padding: 3px 8px; border-radius: 4px; font-family: 'JetBrains Mono', monospace; }
 
+.card-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.2rem; }
+.card-links a { font-size: 0.85rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+.card-links a:hover { text-decoration: underline; }
+.courses .skill-tags { gap: 0.6rem; }
+
 /* Contact & Footer */
+.contact-sub { margin-top: 1rem; }
+.contact-sub a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; }
+.contact-sub a:hover { color: var(--accent); }
 .contact-card { text-align: center; padding: 5rem 2rem; background: var(--card-bg); border-radius: 16px; }
 .email-link { font-size: clamp(1.4rem, 5vw, 2rem); color: var(--accent); font-weight: 700; text-decoration: none; border-bottom: 2px solid transparent; transition: 0.3s; }
 .email-link:hover { border-bottom-color: var(--accent); }

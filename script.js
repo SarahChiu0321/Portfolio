@@ -1,77 +1,72 @@
 /**
  * Sarah Chiu Portfolio Data
- * 更新資料時，只需修改下方的物件與陣列即可。
+ * To update the page, edit the objects and arrays below.
  */
 
-const skillsData = {
-    "Programming": ["Python", "C++", "SQL", "JavaScript"],
-    "AI / ML": ["RAG Architecture", "Prompt Engineering", "LLM Application"],
-    "Web Development": ["React", "Tailwind CSS", "HTML/CSS"],
-    "Financial Analysis": ["Technical Indicators", "Financial Statements", "Quant Analysis"]
-};
+const REPO = "https://github.com/SarahChiu0321/Portfolio/tree/main";
+
+const experienceData = [
+    {
+        title: "Hardware Engineer, R&D Department",
+        meta: "Auden Technologies · Aug 2026 – Present",
+        description: "Schematic design in OrCAD Capture, power-board load testing, first-article inspection and debugging of new board revisions, and PCB insertion-loss measurement with a TRL-calibrated vector network analyzer.",
+        tags: ["OrCAD Capture", "PNA / VNA", "TRL Calibration", "Board Bring-up"]
+    }
+];
 
 const projectsData = [
     {
-        title: "AI 投資特助系統",
-        status: "Completed",
-        description: "利用 LangChain 與 OpenAI 構建的 RAG 應用。整合市場情緒與技術指標（RSI, MA），為使用者提供個人化投資建議。",
-        tech: ["Python", "RAG", "LangChain", "OpenAI"]
+        title: "AI Intelligent Traffic Safety System",
+        meta: "Independent Senior Project · 2024 – 2025",
+        description: "Two camera-based prototypes for crosswalk safety. A roadside YOLOv11 system detects approaching vehicles and projects red or green laser lines for pedestrians (26 ± 2 FPS). An in-vehicle system segments the zebra crossing, detects road users inside it and estimates distance with Monodepth2 (12 ± 1 FPS). Detection mAP@0.5 0.865 over eight classes; crosswalk segmentation mAP@0.5 0.939.",
+        tags: ["YOLOv11", "Monodepth2", "Python"],
+        links: [
+            { label: "Project page", url: REPO + "/pedestrian-safety" },
+            { label: "Report (PDF)", url: REPO + "/pedestrian-safety/report.pdf" },
+            { label: "Poster (PDF)", url: REPO + "/pedestrian-safety/poster.pdf" }
+        ]
     },
     {
-        title: "金融數據分析儀表板",
-        status: "Completed",
-        description: "自動化抓取證券數據並進行技術面視覺化分析，針對股價走勢產出易於理解的趨勢報告。",
-        tech: ["Python", "Pandas", "Matplotlib"]
+        title: "Analog Circuit Design: PCB and HSPICE",
+        meta: "Electronic Circuits Lab I–II · 2024 – 2025",
+        description: "Designed and hand-fabricated a three-stage board: voltage quadrupler, LDO regulator (op-amp with power PMOS) and common-source amplifier. The LDO regulated the 18.1 V quadrupler output to 15.0 V; the amplifier gain was about 1.62.",
+        tags: ["PCB Fabrication", "HSPICE", "Oscilloscope"],
+        links: [
+            { label: "Project page", url: REPO + "/analog-circuit" },
+            { label: "Report (PDF)", url: REPO + "/analog-circuit/pcb-project.pdf" }
+        ]
     },
     {
-        title: "總體經濟數據視覺化工具",
-        status: "Completed",
-        description: "透過爬蟲技術獲取政府公開經濟數據，並以互動式圖表呈現宏觀指標間的歷史關聯性。",
-        tech: ["JavaScript", "API Integration"]
+        title: "Image Steganography Detection",
+        meta: "Team of 4 · Course Project · 2025 – 2026",
+        description: "My parts: the LSB embedding/extraction module (three embedding patterns at 1 or 2 bits per channel, round-trip tested), a class-balanced 2,500-image dataset pipeline, and in the team's FastAPI demo the result display, security alert, hidden-text extraction and exportable scan log.",
+        tags: ["Python", "NumPy", "FastAPI"],
+        links: [
+            { label: "Dataset pipeline", url: "https://github.com/SarahChiu0321/steganography-detection" },
+            { label: "Team repository", url: "https://github.com/brianhuang326/FinalProject" }
+        ]
     }
 ];
 
+const skillsData = {
+    "Design & Simulation": ["OrCAD Capture", "HSPICE", "Verilog"],
+    "Lab": ["PNA S-parameter Measurement", "TRL Calibration", "Oscilloscope", "PCB Fabrication & Soldering"],
+    "Programming": ["Python", "C/C++", "NumPy", "YOLOv11"],
+    "Languages": ["Mandarin (native)", "English", "German (beginner)", "Japanese (beginner)"]
+};
+
 const coursesData = [
-    {
-        name: "大型語言模型與資訊安全系統",
-        meta: "114-2 | AI & Security",
-        desc: "學習將 LLM 應用於資安領域，掌握 AI Agent 的開發流程與系統防禦策略。",
-        tags: ["AI Agents", "Cybersecurity"]
-    },
-    {
-        name: "Python 生成式 AI 實作",
-        meta: "114-2 | AI Practice",
-        desc: "深入實作生成式 AI 應用，透過 Python 掌握 Prompt Engineering 與模型調校。",
-        tags: ["GenAI", "Python"]
-    },
-    {
-        name: "電子學 II (Microelectronics II)",
-        meta: "114-2 | Engineering",
-        desc: "研究進階半導體元件物理與電路設計，培養分析複雜硬體系統的基礎能力。",
-        tags: ["Circuit Design"]
-    },
-    {
-        name: "電磁學 (Electromagnetics)",
-        meta: "114-2 | Engineering",
-        desc: "理解電磁場理論與波傳播原理，建立嚴謹的數學物理模型分析能力。",
-        tags: ["Field Theory"]
-    },
-    {
-        name: "微積分 II (Calculus II)",
-        meta: "114-2 | Mathematics",
-        desc: "掌握進階積分技巧與多變數運算，為經濟計量與工程數學奠定基礎。",
-        tags: ["Calculus"]
-    }
+    "Electrical Circuits", "Circuit Theory", "Electronic Circuits Lab I–II",
+    "Microelectronics I–II", "Electromagnetics", "Signals and Systems",
+    "Engineering Mathematics I–II", "Digital Systems Design and Laboratory"
 ];
 
 /**
- * 渲染邏輯
+ * Rendering
  */
-
 function renderSkills() {
     const container = document.getElementById('skills-container');
     if (!container) return;
-    
     Object.entries(skillsData).forEach(([category, skills]) => {
         const div = document.createElement('div');
         div.className = 'skill-category';
@@ -88,32 +83,33 @@ function renderSkills() {
 function renderCards(data, containerId) {
     const container = document.getElementById(containerId);
     if (!container) return;
-
     data.forEach(item => {
         const card = document.createElement('div');
         card.className = 'card';
-        const tags = item.tech || item.tags || [];
-        const metaInfo = item.status || item.meta;
-        const title = item.title || item.name;
-        const bodyText = item.description || item.desc;
-
+        const links = item.links || [];
         card.innerHTML = `
-            <span class="meta">${metaInfo}</span>
-            <h3>${title}</h3>
-            <p>${bodyText}</p>
+            <span class="meta">${item.meta}</span>
+            <h3>${item.title}</h3>
+            <p>${item.description}</p>
+            ${links.length ? `<div class="card-links">${links.map(l =>
+                `<a href="${l.url}" target="_blank" rel="noopener">${l.label} →</a>`).join('')}</div>` : ''}
             <div class="card-footer">
-                ${tags.map(t => `<span class="mini-tag">${t}</span>`).join('')}
+                ${item.tags.map(t => `<span class="mini-tag">${t}</span>`).join('')}
             </div>
         `;
         container.appendChild(card);
     });
 }
 
-// 網頁載入完成後執行
+function renderCourses() {
+    const container = document.getElementById('courses-container');
+    if (!container) return;
+    container.innerHTML = coursesData.map(c => `<span class="tag">${c}</span>`).join('');
+}
+
 document.addEventListener('DOMContentLoaded', () => {
-    renderSkills();
+    renderCards(experienceData, 'experience-container');
     renderCards(projectsData, 'projects-container');
-    renderCards(coursesData, 'courses-container');
-    
-    console.log("Sarah Chiu Portfolio: All systems functional.");
+    renderSkills();
+    renderCourses();
 });
